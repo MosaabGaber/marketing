@@ -130,3 +130,13 @@ export const testimonials = [
     role: "مدير عيادة",
   },
 ];
+
+export const featuredWork = {
+  image: "/marketingwatch.png",
+  width: 514,
+  height: 654,
+  alt: "ساعة بسوار أبيض على إيد، أرقامها ملخبطة ومكتوب عليها Who cares, I'm already late",
+  title: "ساعة للي دايماً متأخر",
+  text: "أرقام ملخبطة وجملة واحدة: «مش فارقة، أنا متأخر أصلاً». فكرة بسيطة تخليك تقف وتبتسم قبل ما تكمّل سكرول.",
+  cta: "عايز فكرة لمنتجك",
+};
