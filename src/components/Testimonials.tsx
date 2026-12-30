@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-20 md:py-28">
+    <section id="testimonials" data-nosnippet={isDemo.testimonials || undefined} className="py-20 md:py-28">
       <div className="wrap">
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <h2 className="section-title">آراء العملاء</h2>

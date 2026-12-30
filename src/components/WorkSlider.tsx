@@ -14,7 +14,7 @@ export function WorkSlider() {
   const move = (by: number) => setActive((a) => (a + by + count) % count);
 
   return (
-    <section id="work" className="bg-navy-deep text-white">
+    <section id="work" data-nosnippet={isDemo.work || undefined} className="bg-navy-deep text-white">
       <div className="wrap flex flex-wrap items-center gap-x-5 gap-y-2 pt-16 pb-8">
         <h2 className="section-title">شغلنا</h2>
         {isDemo.work && <DemoTag dark />}

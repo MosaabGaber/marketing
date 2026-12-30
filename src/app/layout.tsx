@@ -10,9 +10,16 @@ const alexandria = Alexandria({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: site.title,
   description: site.description,
+  applicationName: site.name,
+  alternates: { canonical: "/" },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   openGraph: {
+    url: "/",
+    siteName: site.name,
     title: site.title,
     description: site.description,
     locale: "ar_EG",

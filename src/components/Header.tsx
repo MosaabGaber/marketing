@@ -20,7 +20,7 @@ export function Header() {
         <a href="#top" aria-label="Growth Lab، أول الصفحة" onClick={() => setOpen(false)}>
           <Logo />
         </a>
-        <nav aria-label="القائمة الرئيسية" className="hidden items-center gap-8 md:flex">
+        <nav aria-label="القائمة الرئيسية" className="hidden items-center gap-8 lg:flex">
           {navLinks.map((l) => (
             <a key={l.href} href={l.href} className="text-mist transition-colors hover:text-white">
               {l.label}
@@ -32,7 +32,7 @@ export function Header() {
         </nav>
         <button
           type="button"
-          className="-me-2 grid size-12 cursor-pointer place-items-center text-white md:hidden"
+          className="-me-2 grid size-12 cursor-pointer place-items-center text-white lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "اقفل القائمة" : "افتح القائمة"}
@@ -47,7 +47,7 @@ export function Header() {
         id="mobile-menu"
         aria-label="قائمة الموبايل"
         hidden={!open}
-        className="border-t border-white/10 bg-navy-deep pb-5 md:hidden"
+        className="border-t border-white/10 bg-navy-deep pb-5 lg:hidden"
       >
         <div className="wrap flex flex-col">
           {navLinks.map((l) => (

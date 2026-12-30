@@ -4,7 +4,7 @@ import { DemoTag } from "./DemoTag";
 
 export function Stats() {
   return (
-    <section id="stats" className="bg-paper py-20 md:py-24">
+    <section id="stats" data-nosnippet={isDemo.stats || undefined} className="bg-paper py-20 md:py-24">
       <div className="wrap">
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <h2 className="section-title">أرقامنا</h2>
